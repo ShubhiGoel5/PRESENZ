@@ -1,0 +1,1152 @@
+﻿UCS503- Software Engineering Lab
+PRESENZ
+UCS 503 Software Engineering Project Report
+END-Semester Evaluation
+ 
+Submitted by:
+(<102316073>)DRISHTI
+(<102316079>)SHREYA SHARMA
+(<102316081>)TEJVIR SINGH GREWAL
+(<102316085>)VISHESH KUMAR BANSAL 
+
+
+BE Third Year,CSE 
+Group No:5 
+
+
+Submitted to:
+DR DAMINI ARORA
+
+
+  
+
+Computer Science and Engineering Department
+TIET, Patiala
+
+
+
+
+INDEX
+S. No.
+	Assignment
+	Page No.
+	1.
+	Project Selection Phase
+	4
+	1.1
+	Software Bid
+	4
+	1.2
+	Project Overview
+	7
+	2.
+	Analysis Phase
+	14
+	2.1
+	Use Cases
+	14
+	2.1.1
+	Use Case Diagrams
+	14
+	2.1.2
+	Use Case Templates
+	15
+	2.2
+	Activity Diagram and Swimlane Diagrams
+	18
+	2.3
+	Data Flow Diagrams (DFDs)
+	20
+	2.3.1
+	DFD Level 0
+	20
+	2.3.2
+	DFD Level 1
+	20
+	2.3.3
+	DFD Level 2
+	21
+	2.4
+	Software Requirement Specification (IEEE Format)
+	23
+	2.5
+	User Stories and Story Cards
+	36
+	3.
+	Design Phase
+	48
+	3.1
+	Class Diagram
+	38
+	3.2
+	Sequence Diagram
+	40
+	3.3
+	Collaboration Diagram
+	42
+	3.4
+	State Chart Diagrams
+	44
+	4.
+	Implementation
+	48
+	4.1
+	Component Diagrams
+	48
+	4.2
+	Deployment Diagrams
+	50
+	4.3
+	Screenshots
+	52
+	5.
+	Testing
+	58
+	5.1
+	Test Plan
+	58
+	5.2
+	Test Cases
+	60
+	5.3
+	Test Reports by Peers
+	65
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Project Selection Phase
+1.1 Software Bid
+
+
+Software Bid/ Project Teams
+
+
+UCS 503- Software Engineering Lab
+Group : 5                                                                               Dated: ……..2025
+
+
+Team Name:
+Team ID (will be assigned by Instructor):
+
+
+Please enter the names of your Preferred Team Members. :
+
+
+∙ You are required to form a three to four person teams
+∙ Choose your team members wisely. You will not be allowed to change teams.
+
+
+Name
+	Roll No
+	Project Experience
+	Programming Language used
+	Signature
+	Vishesh Kumar Bansal
+
+
+	102316085
+	AI Student Attention Monitoring System, Social Media Management System , AI based dynamic traffic light management system.
+	Python, JS,PL/SQL
+	
+
+	Tejvir Singh Grewal
+	102316081
+	AI Student Attention Monitoring System, AI Smart Retail inventory Management System, Social Media Management System
+	Python, JS, SQL, PLSQL
+	
+
+	Drishti
+
+
+	102316073
+	Social Media Management System, AI Symptom Checker & Medicine Reminder System, Travel Management System
+	JS, Python, SQL
+	
+
+	Shreya Sharma
+
+
+	102316079
+	Social Media Management, Movie Ticket Booking System, AI Symptom Checker & Medicine Reminder System, Travel Management System
+	JS, Python, SQL
+	
+
+	
+
+
+
+Programming Language / Environment Experience
+
+
+List the languages you are most comfortable developing in, as a team, in your order of preference. Many of the projects involve Java or C/C++ programming.
+1. JavaScript
+2. Python
+3. C/C++
+
+
+Choices of Projects:
+
+
+Please select 4 projects your team would like to work on, by order of preference: [Write at-least one paragraph for each choice (motivation, reason for choice, feasibility analysis, etc.)]
+
+
+
+
+	Project Name
+	Unique Selling Point
+	First Choice
+	AI-Powered Personal Productivity Enhancer
+
+
+
+
+	This project uses behavioral analytics to detect focus loss or fatigue based on computer interaction patterns, such as mouse movement, typing rhythm, and window-switching behavior, and then suggests smart breaks or focus reminders. Its unique value lies in being non-intrusive and entirely local, meaning no sensitive data is sent to the cloud. By integrating lightweight machine learning models in Python with tools like PyAutoGUI, pandas, and sklearn, it offers users a seamless, privacy-first way to understand and improve their digital work habits.
+	Second Choice
+	Presenz
+
+
+
+
+	Presenz delivers reliable, proxy-proof attendance by combining real-time face recognition with GPS location verification. Its unique selling point lies in its dual authentication approach — not only does it confirm the user’s identity through AI-powered facial recognition, but it also verifies their exact location to ensure they are physically at the designated site. Built with Python (leveraging OpenCV, geopy, and advanced face recognition libraries), Presenz brings accuracy, transparency, and trust to the process, addressing the rising issue of attendance fraud in schools, universities, and workplaces.
+	Third Choice
+	MediBox – Pill Reminder with Expiry & Refill Detection-
+
+
+
+
+
+
+
+
+	MediBox automates medicine management by using OCR to detect expiry dates and pill names directly from packaging images, removing the need for manual input. Its standout feature is the ability to proactively remind users about medication schedules, upcoming expiries, and refill needs—all without requiring external sensors or wearables. Implemented in Python with OCR and scheduling logic, it offers high practical value, especially for the elderly or patients with chronic illnesses.
+
+
+	Fourth Choice
+	FacePointer
+
+
+
+
+	FacePointer enables hands-free computer control by translating facial movements into cursor navigation, providing an inclusive tech solution for people with motor impairments. The USP lies in its lightweight, hardware-free setup, leveraging MediaPipe for real-time facial tracking and PyAutoGUI for smooth cursor control. This approach makes accessibility tools more approachable, affordable, and easy to deploy, all while delivering a meaningful impact within a short development timeline.
+	
+
+
+
+Additional Remarks/ Inputs
+
+
+Please tell us about any other factors that we should take into consideration (e.g., if you really would like to work on a project for some particularly convincing reason).
+………………………………………………………………………………………………
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.2  project overview
+Executive Summary
+Marking attendance is something we do almost every day — in schools, colleges, offices, or even at events. Yet, the way it’s usually done is slow, outdated, and often inaccurate. Calling out names, signing sheets, or swiping ID cards takes time and is open to misuse, like having a friend mark your presence when you’re not actually there.
+Our project aims to fix this with a smart, mobile-first attendance system that checks two things before marking you present:
+1. Your face — so we know it’s really you.
+2. Your location — so we know you’re actually where you’re supposed to be.
+This dual verification approach makes proxy attendance almost impossible and speeds up the process to just a few seconds. Everything is stored in the cloud instantly, so admins or teachers can see attendance in real time, from anywhere.
+
+
+Present a Solution
+We’re building a mobile app that’s simple to use:
+1. Open the app, log in, and tap “Mark Attendance”.
+2. The camera will take your picture and verify it against your stored profile.
+3. At the same time, the app checks your GPS location to ensure you’re in the right place.
+4. If both checks pass, your attendance is recorded instantly in the cloud.
+On the admin side, there’s a dashboard to view attendance live, track reports, and even check the location from which each person marked their presence.
+
+
+Novelty / Unique Selling Point
+1. Two-step security: Face + GPS check for ultimate authenticity.
+2. No expensive hardware: Works on any smartphone.
+3. Instant updates: Attendance shows up in real-time for admins.
+4. Scales easily: Suitable for classrooms, offices, or events without changes in infrastructure.
+
+
+
+
+
+
+Objectives
+1. Make attendance marking quick and effortless.
+2. Remove the possibility of fake or proxy attendance.
+3. Keep all records digital, secure, and easy to access.
+4. Allow admins to track attendance live from anywhere.
+5. Build a system that works for small teams and large organizations alike.
+
+
+Methodology
+We will follow a structured software engineering methodology that combines requirement gathering, design, development, testing, deployment, and maintenance.
+Step 1: Requirement Analysis
+1. Engage with teachers, managers, and students/employees to understand pain points of existing attendance systems.
+2. Document functional requirements (face recognition, GPS, reports) and non-functional requirements (security, scalability, real-time performance).
+Step 2: System Design
+1. UI/UX Design: Create mobile app wireframes including login, attendance capture, and reports.
+2. Database Design: Define entities like Users, Attendance Records, and Admins.
+3. Data Flow:
+   * User captures face image
+   * GPS data fetched
+   * Request sent to backend
+   * Verification performed
+   * Attendance stored and visible in dashboard
+Step 3: Technology Selection
+1. Backend & Cloud: Firebase (Firestore + Storage + Auth) for simplicity, scalability, and real-time sync.
+2. Face Recognition: MediaPipe (lightweight, mobile-friendly).
+3. Location Services: Native Android/iOS GPS APIs.
+4. App Development: Flutter (cross-platform, Android & iOS).
+Step 4: Development
+1. Phase 1: Build core User Interface with login, attendance button, and dashboard access.
+2. Phase 2: Integrate face recognition module for user verification.
+3. Phase 3: Add GPS-based geofencing to restrict attendance to specific locations.
+4. Phase 4: Connect with Firebase backend for data storage and authentication.
+5. Phase 5: Implement Admin Dashboard for monitoring.
+Step 5: Testing
+1. Unit Testing: Test each module (login, face detection, GPS fetch).
+2. Integration Testing: Verify combined workflow (face + location + database).
+3. Pilot Testing: Small group of users (e.g., 10 students in a class) to validate real-world conditions.
+4. Performance Testing: Ensure the system can handle 250+ requests in 2 minutes without delays.
+Step 6: Deployment
+1. Deploy mobile app on Play Store (Android) and optionally App Store (iOS).
+2. Configure Firebase cloud services and set up admin accounts.
+3. Train teachers/managers on how to use the admin dashboard.
+Step 7: Maintenance & Improvement
+1. Monitor app performance and server logs.
+2. Collect feedback from users and admins.
+3. Regularly update app features (e.g., adding notifications, analytics).
+4. Scale backend if user base grows beyond initial projections.
+
+
+Deliverables / Outcomes
+1. A fully working mobile app for marking attendance.
+2. Face recognition and GPS location verification.
+3. Cloud-based database with secure records.
+4. Admin dashboard for live monitoring and report generation.
+5. User guide and technical documentation.
+
+
+
+
+Look & Feel of the Product
+1. For users: Clean, modern interface with a single big button to mark attendance, camera preview, and instant confirmation.
+2. For admins: Dashboard with a table of attendance records, location maps, and date filters.
+3. Design theme: A calming blue-and-white gradient for trust and professionalism.
+4. Experience: Fast, minimal steps, and zero confusion.
+
+
+Scope of Application
+1. Schools & Colleges – Save classroom time and prevent proxies.
+2. Offices – Track employee presence, integrate with HR systems.
+3. Events – Manage guest check-ins efficiently.
+4. Field Teams – Ensure workers are at the correct site before marking attendance.
+
+
+Timeline / Gantt Chart
+  
+
+Feasibility report
+
+
+Go / No Go Decision: Go
+
+
+Aspects of Project Feasibility – Preparations and Analysis
+A. Technical Feasibility
+The proposed solution — a mobile-based attendance system using face recognition and GPS verification — is technically practical and achievable with current technology. However, certain nuances need to be considered:
+1. Technology Availability: Tools such as Firebase (for authentication, cloud storage, and real-time database), MediaPipe/OpenCV (for facial recognition), and native GPS APIs (for geolocation) are mature, widely used, and well-documented. This reduces the risk of implementation failure. However, a limitation is that face recognition performance may vary under different lighting conditions or device camera qualities, requiring optimization.
+2. Expertise:The development team possesses prior experience in mobile app development, cloud integration, and AI-based recognition systems. Still, building a real-time, dual-authentication mechanism (face + GPS) demands careful testing and fine-tuning. Knowledge gaps, such as large-scale load testing or compliance with evolving data privacy laws, may require additional learning or consultation.
+3. Infrastructure Needs:Since the system only requires standard smartphones, no special hardware costs are involved. However, cloud dependency introduces an element of reliance on internet connectivity and latency, which may affect user experience in areas with poor network coverage.
+4. Scalability: Cloud-based auto-scaling ensures that the system can handle hundreds or even thousands of requests per minute. However, performance bottlenecks could emerge if face image processing is done entirely server-side without leveraging on-device computation. A hybrid approach (device-side face detection + server-side verification) may be considered to balance scalability with cost-efficiency.
+
+
+B. Managerial Feasibility
+1. Team Competence: The project team has the required skills to oversee development, deployment, and maintenance. The challenge will be ensuring effective coordination between frontend developers, backend engineers, and testers, especially since the project integrates multiple technologies (AI + GPS + cloud).
+2. Team Structure: Roles are well-defined (Project Manager, Mobile Developers, Backend Engineer, UI/UX Designer, QA Tester). A risk is potential overlap in responsibilities, so clear task ownership will be critical.
+3. Processes: The project will follow an Agile methodology with 2-week sprints. This ensures flexibility and quick iteration, though it may require disciplined sprint reviews and retrospectives to prevent scope creep.
+4. Experience: While the team has prior experience in software delivery, scaling an application for real-time multiuser access might be relatively new, making careful risk monitoring necessary.
+
+
+C. Economic Feasibility
+The app offers a cost-effective alternative to manual registers and biometric hardware systems.
+1. Cost Drivers: Most development tools are open-source, reducing initial investment. The main expenses are cloud hosting (usage-based) and potential third-party API costs.
+2. ROI: By reducing payroll fraud, proxy attendance, and wasted administrative hours, the system delivers strong operational efficiency. However, the economic benefit depends on adoption scale — larger institutions realize faster ROI than smaller ones.
+3. Breakeven Point: For medium-sized organizations, the breakeven point is expected in 6–9 months. Smaller organizations may take longer, especially if cloud hosting costs outweigh manual tracking savings.
+D. Financial Feasibility
+The project incurs minimal upfront costs, as development is conducted in-house and relies on free or low-cost tools. The primary financial considerations are cloud hosting charges and scaling costs. Since the app is also being built as part of a learning/research initiative, financial risks are negligible. However, long-term sustainability requires commitment to ongoing maintenance and technical support, which may indirectly incur human-resource costs.
+E. Cultural Feasibility
+The app aligns well with the ongoing digital transformation in education and workplaces. Since most users are already comfortable with smartphones, adoption barriers are low. That said, resistance to change may occur in institutions accustomed to traditional methods. Training and awareness campaigns will be necessary to encourage smooth adoption.
+
+
+F. Social Feasibility
+The system enhances punctuality, fairness, and transparency, ensuring equal accountability among all users. While this fosters trust, some users may express concerns about privacy (e.g., face data storage). Addressing these concerns through data encryption, anonymization, and transparent policies will be critical for social acceptance.
+G. Safety Feasibility
+The app does not introduce any physical risks. Safety concerns primarily revolve around data security. End-to-end encryption, secure authentication, and GDPR/DPDP compliance will ensure that personal data remains protected. However, regular vulnerability assessments should be planned to maintain ongoing safety.
+
+
+H. Political Feasibility
+The system complies with local labor, education, and data privacy regulations. Since privacy regulations vary across jurisdictions, the app must remain adaptable — e.g., allowing region-specific data storage policies. Potential political sensitivity may also arise if face recognition is perceived as surveillance, so emphasizing consent-based use is vital.
+
+
+Technical Feasibility – Nuanced Analysis
+1. Practicality of Technology : The solution is technically practical since the core technologies are proven. Yet, real-world deployment will test robustness against challenges like poor lighting, device diversity, and network instability.
+2. Technology Availability: All required tools are easily accessible, but reliance on third-party platforms (e.g., Firebase) creates a vendor lock-in risk, which should be acknowledged.
+3. Expertise and Schedule: The team has the required expertise, and the proposed 8-week cycle is reasonable. However, unforeseen challenges — such as debugging GPS drift or optimizing face recognition — could extend timelines. Including a buffer period is advisable.
+4. Technology Maturity: Face recognition and GPS APIs are sufficiently mature to support reliable deployment. Still, bias in AI models (e.g., reduced accuracy for different skin tones or facial features) remains an ongoing concern in the wider AI community. Mitigation strategies (like dataset balancing and fairness testing) should be integrated.
+
+
+
+
+
+
+
+
+
+
+2. Analysis Phase
+2.1 Use Cases
+2.1.1 Use-case Diagram
+  
+
+2.1.2 Use-case templates
+  
+
+  
+
+
+
+  
+
+  
+
+
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.2.1 Activity Diagrams
+
+
+  
+
+  
+
+
+
+  
+
+2.2.2 Swimlane Diagram
+
+
+  
+
+
+
+2.3 Data Flow Diagrams(DFDs)
+2.3.1 DFD Level 0  
+2.3.2 DFD Level 1
+  
+
+2.3.2 DFD Level 2
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PRESENZ
+Software Requirements Specification (SRS)
+Report
+
+
+Version: 1.0
+Prepared by: Group 5
+Date: 19 August 2025
+ 
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+Computer Science and Engineering Department
+TIET, Patiala
+
+
+
+
+Table of Contents
+Section
+	Subsections
+	1. Introduction
+	1.1 Purpose
+	1.2 Document Conventions
+	1.3 Intended Audience and Reading Suggestions
+	1.4 Product Scope
+	1.5 References
+	2. Overall Description
+	2.1 Product Perspective
+	2.2 Product Functions
+	2.3 User Classes and Characteristics
+	2.4 Operating Environment
+	2.5 Design and Implementation Constraints
+	2.6 User Documentation
+	2.7 Assumptions and Dependencies
+	3. External Interface Requirements
+	3.1 User Interfaces
+	3.2 Hardware Interfaces
+	3.3 Software Interfaces
+	3.4 Communications Interfaces
+	4. System Features
+	4.1 User Authentication
+	  4.1.1 Description and Priority
+	  4.1.2 Stimulus/Response      Sequences
+	  4.1.3 Functional Requirements
+	4.2 Attendance Marking
+	  4.2.1 Description and Priority
+	  4.2.2 Stimulus/Response Sequences
+	  4.2.3 Functional Requirements
+	4.3 Attendance Database Storage
+	4.4 Report Generation
+	4.5 Notifications
+	4.6 Admin Dashboard
+	5. Other Non-Functional Requirements
+	5.1 Performance Requirements
+	5.2 Security Requirements
+	5.3 Scalability Requirements
+	5.4 Usability Requirements
+	6. Hardware & Software Requirements
+	—
+	7. Constraints
+	—
+	
+
+
+1. Introduction
+1.1 Purpose
+The purpose of Presenz is to provide a modern, reliable, and automated solution for managing attendance in educational institutions. Traditional methods, such as manual roll calls and paper registers, are inefficient, time-consuming, and prone to human errors. Moreover, they leave room for unethical practices like proxy attendance, which undermines the credibility of attendance records.
+This system solves these challenges by using a dual-verification process. First, it employs advanced face recognition technology to authenticate the identity of the student using the device’s camera. Second, it uses location-based services powered by GPS and Google Maps geofencing to verify that the student is physically present within the classroom boundary. Attendance is marked only when both verifications are successful, thereby ensuring fairness, security, and integrity of the process.
+By combining biometric verification with geolocation, Presenz significantly enhances classroom efficiency, saves valuable teaching time, and ensures that attendance data is stored securely in the cloud. Teachers and administrators gain real-time insights and analytics, while students benefit from a transparent and trustworthy system that records their presence accurately.
+1.2 Document Conventions
+This document has been prepared following standard software engineering practices. Functional requirements are described using clearly numbered points for precision and traceability. Non-functional requirements are organized into four major categories: performance, security, scalability, and usability. All system diagrams, such as use case models, entity-relationship diagrams, and system flows, are described textually for clarity, though they may also be represented visually in the design phase.
+References to external technologies and services, such as Google Maps API, TensorFlow, and Firebase, are explicitly provided to establish their role in the system. This ensures that both technical and non-technical readers can easily follow the flow of the document.
+
+
+1.3 Intended Audience and Reading Suggestions
+This document has been developed for different user groups, each with its own purpose:
+1. Students, who should understand how attendance is recorded and how their presence is verified through face recognition and GPS validation. They will primarily engage with the mobile application.
+2. Teachers, who will use the system to monitor attendance in real-time, validate classroom participation, and generate class-level summaries. Their role is more supervisory in nature.
+3. Administrators, who will oversee the overall functioning of the system, manage student and teacher records, and generate institution-wide reports. They will mainly use the web-based dashboard.
+4. Developers and testers, who will use this document as a foundation for system design, coding, and validation. They should refer to it for both functional requirements and technical constraints.
+By addressing all of these groups, the document ensures clarity in communication and prevents ambiguity during development, deployment, and usage.
+1.4 Product Scope
+Presenz is designed as a cross-platform system available on both mobile and desktop platforms. For students, it provides a simple and automated way to mark attendance by scanning their face, while the system validates their device’s location using the Google Maps API. For teachers and administrators, it offers a reliable dashboard that ensures attendance records are up to date, error-free, and easily accessible.
+The scope of the product can be summarized as follows:
+1. Accuracy is ensured through the combination of biometric recognition and location verification, which prevents false or proxy attendance.
+2. Time efficiency is achieved by eliminating the need for traditional roll calls, which consume valuable instructional time.
+3. Transparency is provided by allowing students to view their attendance records anytime, thereby reducing disputes and confusion.
+4. Analytics are made available for teachers and administrators, enabling them to generate attendance insights at daily, weekly, or monthly intervals.
+5. Scalability is built into the system, making it applicable not just for schools and colleges but also for universities, professional training centers, and corporate organizations.
+By offering these benefits, Presenz serves as a comprehensive solution that can adapt to a wide range of institutional needs.
+1.5 References
+The following references were used while preparing this document:
+[1] K. E. Wiegers, Software Requirements Specification: Recommended Practice.IEEE,1999.[Online].
+Available: https://ieeexplore.ieee.org/document/773959
+[2] Google Developers, Google Maps Platform Documentation. Google, 2025.[Online]. Available: https://developers.google.com/maps
+[3] OpenCV.org, OpenCV Documentation. OpenCV, 2025. [Online]. Available: https://docs.opencv.org
+[4] TensorFlow, TensorFlow API Documentation. Google, 2025. [Online]. Available: https://www.tensorflow.org/api_docs
+[5] Firebase, Firebase Documentation. Google, 2025. [Online]. Available: https://firebase.google.com/docs
+[6] MongoDB, MongoDB Atlas Documentation. MongoDB, 2025. [Online]. Available: https://www.mongodb.com/docs/atlas
+
+
+
+
+
+
+
+
+
+
+2. Overall Description
+2.1 Product Perspective
+Presenz is envisioned as a new-generation system to replace outdated manual and semi-automated methods of attendance tracking. While it can function independently, it also supports integration with existing institutional systems such as Learning Management Systems (LMS) and Enterprise Resource Planning (ERP) platforms through secure APIs. This allows institutions to incorporate Presenz into their digital infrastructure with minimal disruption.
+The system is modular, meaning that individual components such as face recognition, location verification, reporting, and notifications can evolve independently without affecting the entire platform. This makes it adaptable to future upgrades, such as integrating with additional biometric authentication methods or supporting more advanced analytics.
+2.2 Product Functions
+The system will support the following primary functions:
+1. User authentication through secure, role-based login to differentiate between students, teachers, and administrators.
+2. Attendance marking using a dual-check process: identity verification through face recognition and location verification through GPS geofencing.
+3. Cloud-based storage of attendance records, which guarantees accessibility, reliability, and backup.
+4. Report generation that provides daily, weekly, and monthly attendance summaries, with an option for export in multiple formats.
+5. Notifications sent to students, teachers, and administrators to keep them informed of attendance status, summaries, or anomalies.
+6. An administrative dashboard that allows management of users, courses, classes, and institution-level reports.
+These functions ensure that the system is comprehensive, reliable, and aligned with the needs of all stakeholders.
+
+
+2.3 User Classes and Characteristics
+The users of Presenz are categorized into three groups. Students will primarily interact with the mobile application to mark their attendance. Teachers will use the dashboard to verify attendance records, validate classroom participation, and address discrepancies. Administrators will oversee the institution-wide use of the system, ensuring proper configuration, managing users, and generating reports.
+Each class of users requires a tailored interface that suits their role. Students need simplicity and speed, teachers require efficient monitoring tools, and administrators need powerful control and analytics. The design of Presenz ensures that these diverse needs are met without compromising usability.
+2.4 Operating Environment
+The system is designed to operate across multiple platforms. On mobile devices, it will be developed using Flutter, ensuring compatibility with both Android and iOS. Teachers and administrators will access the system through a web dashboard, available on both Windows and Linux operating systems.
+Stable internet connectivity is required at all times for synchronization, as attendance records are stored in the cloud. Devices must also be equipped with a functional camera for face recognition and GPS capabilities for location validation. Without these minimum requirements, the system cannot operate reliably.
+2.5 Design and Implementation Constraints
+There are several constraints that may affect the system’s performance. Face recognition accuracy may be reduced under poor lighting conditions or with low-quality device cameras. Location accuracy is dependent on GPS signals, which can sometimes be weak indoors; however, Wi-Fi-assisted location services may mitigate this issue.
+The system also relies on continuous internet connectivity to synchronize data with the cloud, meaning offline functionality will be limited. Finally, data privacy and security standards, such as GDPR and IT regulations, must be followed to ensure compliance with global and national laws.
+
+
+
+
+2.6 User Documentation
+The system will be supported by comprehensive documentation. Students, teachers, and administrators will have access to tailored user guides that explain their specific workflows. In addition, an FAQ and troubleshooting section will be integrated into the mobile application to resolve common issues quickly.
+For administrators and technical staff, training manuals will be provided to assist with initial setup, configuration, and institutional management. These resources will ensure smooth adoption and reduce the learning curve associated with the system.
+2.7 Assumptions and Dependencies
+The development of this system is based on certain assumptions. It is assumed that all students and teachers will have access to smartphones or laptops equipped with functioning cameras and GPS sensors. Reliable internet connectivity is assumed to be available during teaching hours.
+The system is also dependent on external APIs such as Google Maps for geolocation and OpenCV/TensorFlow for face recognition. The continued availability and support of these services are crucial for the system’s functionality.
+
+
+3. External Interface Requirements
+3.1 User Interfaces
+The system will include different user interfaces depending on the role of the user. Students will first encounter a secure login screen where they authenticate themselves using institutional credentials. Once logged in, they will be directed to the attendance screen. On this screen, the device’s camera will activate automatically to perform face recognition, while the system simultaneously validates their GPS location within the classroom geofence. Attendance will be marked only if both conditions are satisfied.
+Teachers will access a dashboard where they can view attendance summaries in real-time. This interface will provide options to filter attendance by date, course, or student. Teachers will also have the ability to confirm or review anomalies, such as repeated absences. Administrators will have a more advanced dashboard with institution-level tools for managing user accounts, courses, and class schedules. They will also be able to view analytics through graphs and charts and export records for reporting purposes.
+3.2 Hardware Interfaces
+The hardware requirements for the system are minimal but essential. For students, the mobile device or laptop must have two core components: a functioning camera for capturing facial images and a GPS sensor for location verification. Teachers and administrators will typically use laptops or desktops, which may not require GPS but must be connected to the internet.
+On the backend, the system will rely on cloud servers capable of handling multiple requests simultaneously. These servers must be scalable to accommodate the varying load that comes from different institutions, ranging from small classrooms to large universities with thousands of users.
+3.3 Software Interfaces
+The system will consist of both frontend and backend components. The frontend will be built using Flutter to ensure that a single codebase can serve Android and iOS platforms efficiently. The backend will be developed using Firebase services such as Authentication and Firestore, or alternatively using FastAPI with MongoDB for institutions requiring greater customization.
+Several external APIs will be integrated into the system. For face recognition, libraries such as OpenCV and TensorFlow will be used. For location verification, Google Maps API will be used to provide accurate GPS and geofencing functionality. The system will also support exporting attendance records in widely used formats, including CSV and PDF, to ensure compatibility with existing reporting workflows.
+3.4 Communications Interfaces
+All communications between client devices and the server will occur over HTTPS, ensuring secure and encrypted data transmission. The system will rely on consistent internet connectivity, either through Wi-Fi or mobile data, for all users. Institutions must ensure that classrooms have sufficient internet access to support multiple students logging in simultaneously.
+
+
+
+
+4. System Features
+4.1 User Authentication
+Authentication will be role-based, ensuring that students, teachers, and administrators log in with the appropriate permissions. The login process will support institutional credentials, while OAuth-based secure login options can also be enabled. Session management will be handled using secure tokens to prevent unauthorized access.
+
+
+4.2 Attendance Marking
+The attendance marking process will follow a strict verification pipeline. First, the system will capture the student’s facial image using the device camera and compare it with the stored facial embeddings. Second, the system will check the GPS location of the device and verify it against classroom coordinates defined through geofencing. Attendance will be marked only when both conditions are met, ensuring integrity. This dual-layer verification prevents proxy attendance and enhances fairness across the classroom.
+4.3 Attendance Database Storage
+Every attendance record will contain the student’s ID, class, timestamp, and location log. These records will be encrypted and stored in a cloud database. Administrators will have access to historical records for analysis, while students will only have access to their personal attendance history. Data retention policies will be followed to comply with institutional and legal requirements.
+4.4 Report Generation
+The system will provide report generation capabilities at multiple levels. Daily reports will provide quick insights into class-level participation, weekly reports will highlight trends, and monthly reports will serve as official institutional records. Reports can be exported in CSV or PDF formats, making them easy to integrate with existing workflows. Teachers can use these reports for grading or participation tracking, while administrators can use them for policy-making.
+
+
+
+
+4.5 Notifications
+The system will make extensive use of notifications to keep users informed. Students will receive confirmation messages when their attendance is successfully recorded, as well as alerts in case of absence. Teachers will be notified with daily summaries of attendance for their classes, and administrators will receive alerts about anomalies, such as large-scale absenteeism or system errors. Notifications will ensure proactive communication across all levels of the institution.
+4.6 Admin Dashboard
+The administrative dashboard will serve as the control centre of the system. Administrators will be able to manage student and teacher accounts, assign roles, and configure classes. The dashboard will also include institution-level analytics that highlight attendance patterns and problem areas. With these insights, administrators can take corrective actions such as policy changes or targeted student engagement.
+
+
+5. Other Non-Functional Requirements
+5.1 Performance Requirements
+The system must scale to handle at least 250 attendance requests within two minutes, which is sufficient for a large classroom. Location verification should complete within five seconds to ensure smooth operation. The backend must be designed to handle high traffic, particularly during peak times when multiple classes start simultaneously.
+5.2 Security Requirements
+All sensitive data must be encrypted both in transit and at rest. Authentication will be token-based to prevent session hijacking. Biometric data will not be stored as raw images but as encrypted embeddings that cannot be reverse-engineered. Role-based access control will ensure that students, teachers, and administrators can only access data relevant to their responsibilities.
+
+
+
+
+5.3 Scalability Requirements
+The system must be capable of supporting multiple institutions, each with thousands of users. Cloud deployment will allow horizontal scaling, where new servers can be added as the number of users grows. The architecture will also support integration with additional APIs in the future, such as fingerprint scanning or iris recognition, without requiring major changes.
+5.4 Usability Requirements
+The interface must remain simple and intuitive, even for users with limited technical skills. Students should be able to mark attendance within seconds, without navigating complex menus. Teachers and administrators should be able to generate reports and view analytics with minimal training. The system will follow accessibility guidelines to ensure inclusivity for differently-abled users.
+
+
+6. Hardware and Software Requirements
+The successful deployment of the system requires the following minimum requirements:
+1. The frontend will be developed using Flutter to ensure cross-platform compatibility.
+2. The backend will use Firebase (Authentication and Firestore) or FastAPI with MongoDB for scalability and flexibility.
+3. User devices must have a functioning camera for face recognition and a GPS sensor for location verification.
+4. Reliable internet connectivity is required at all times to synchronize attendance records with the cloud.
+5. Administrative systems must have modern web browsers to access the dashboard seamlessly.
+
+
+
+
+
+
+7. Constraints
+The system is subject to several constraints that may affect its performance. The accuracy of face recognition depends on external conditions such as lighting, camera resolution, and device processing power. Similarly, GPS accuracy may decrease indoors, although this can be partially offset by Wi-Fi-assisted location services.
+Another constraint is the requirement for stable internet connectivity. Without reliable access, attendance data cannot be synchronized with the cloud, potentially causing delays or inaccuracies. Furthermore, the system must comply with legal frameworks such as the General Data Protection Regulation (GDPR) and local IT laws to ensure privacy and security. Institutions deploying the system must therefore ensure that policies and practices align with these regulations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.5 User Stories and Story Cards
+1.   
+  
+
+
+
+
+
+
+
+
+
+
+
+2.
+  
+
+  
+
+
+
+3.  
+
+
+  
+
+
+
+
+
+
+
+4.
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+5.
+  
+
+  
+
+6.     
+7.     
+8.     
+9.     
+
+
+10.  
+  
+
+11.      
+12.     
+3. Design Phase
+3.1 Class Diagram
+  
+
+
+
+3.2 Sequence Diagram
+Case 1: Student Attendance Marking Sequence
+  
+
+
+
+
+
+
+
+Case 2: Teacher Attendance Viewing Sequence
+  
+
+
+
+
+
+
+
+
+
+3.3 Collaboration Diagram
+Case 1: Student Marks Attendance
+  
+
+
+
+Case 2: Teacher Views Attendance
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.4 State Chart Diagrams
+Case 1: Student State Chart – Attendance Process
+  
+
+
+
+
+
+Case 2: Teacher State Chart – Attendance Viewing Process
+  
+
+
+
+Case 3: System / Session State Chart
+  
+
+
+
+
+
+4. Implementation
+4.1 Component Diagram
+  
+
+4.2 Deployment Diagram
+  
+
+
+
+
+
+4.3 Screenshots
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. Testing
+5.1 Test Plan
+Objectives of the Test Plan:
+* To verify that all functional requirements of PRESENZ are correctly implemented
+* To ensure accurate face recognition and GPS-based location verification
+* To validate secure authentication for students and teachers
+* To confirm proper storage and retrieval of attendance data from the database
+* To ensure the system is free from critical errors and failures
+Scope of Testing:
+* Student Login Module
+* Teacher Login Module
+* Face Recognition Module
+* GPS and Location Verification Module
+* Attendance Management Module
+* Database Storage and Retrieval
+* Security and Access Control
+Testing Approach:
+* Unit Testing: Individual modules such as authentication, attendance, and face recognition are tested separately.
+* Integration Testing: Interaction between user interface, backend services, and database is tested.
+* System Testing: The complete system is tested in a real-time environment.
+* User Acceptance Testing: Final testing is done to verify that the system meets user expectations.
+Test Environment:
+* Client Devices: Mobile Phone and Laptop
+* Server: Backend deployed on Render
+* Database: MongoDB Atlas
+* Network: Internet using HTTPS communication
+Test Entry Criteria:
+* All modules are successfully developed
+* Database connection is established
+* User interfaces are functional
+* Required hardware such as camera and GPS is available
+Test Exit Criteria:
+* All test cases are executed successfully
+* No critical defects remain
+* Attendance is correctly recorded and displayed
+* Database operations are verified
+* Security checks are validated
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.2 Test Cases
+  
+
+  
+
+
+
+
+
+  
+
+  
+
+
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+5.3 Test Reports by Peers
+Peer testing was carried out to understand how the PRESENZ system performs when used by actual users. For this purpose, a few classmates and peers who were not part of the development team tested the application. This helped in getting unbiased feedback on the working, usability, and overall performance of the system.
+During peer testing, users performed common activities such as student login, marking attendance using face and location verification, teacher login, and viewing attendance records. They also tried different situations like entering wrong login details, marking attendance multiple times, and checking camera permission behavior. Their experience while using the system was carefully observed and noted.
+Most of the feedback received from peers was positive. The system worked smoothly and gave accurate results in normal usage. A few small suggestions were given related to improving the clarity of messages shown on the screen and making the interface more user-friendly. No major functional problems or critical errors were found during testing. The small issues that were identified were corrected after review.
+Overall, peer testing helped in improving the quality of the PRESENZ system and increased confidence that the application is reliable and suitable for real-world use in an academic environment.
