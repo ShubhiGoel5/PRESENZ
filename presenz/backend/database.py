@@ -30,6 +30,15 @@ class DatabaseManager:
             self.client = MongoClient(config.MONGODB_URI, serverSelectionTimeoutMS=8000)
             self.client.admin.command("ping")
             self.db = self.client[config.MONGODB_DB]
+        self._ensure_indexes()
+
+    def _ensure_indexes(self):
+        self.db["users"].create_index("email")
+        self.db["sessions"].create_index([("course_id", 1), ("is_active", 1)])
+        self.db["attendance"].create_index([("session_id", 1), ("student_id", 1)])
+        self.db["attendance"].create_index("course_id")
+        self.db["notifications"].create_index([("user_id", 1), ("created_at", -1)])
+        self.db["verification_log"].create_index([("student_id", 1), ("session_id", 1)])
 
     def disconnect(self):
         if not self.embedded:

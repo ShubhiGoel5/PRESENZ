@@ -14,9 +14,9 @@ First load needs internet (face models, charts and map tiles come from CDNs).
 
 Demo logins (password `Presenz@123`): student `102316073`, teacher `T1001`, admin `ADM001`.
 
-### Database
+### Database & Deployment
 - Default: embedded MongoDB-compatible store (mongomock) saved to `data/db.json` - nothing to install.
-- Real MongoDB / Atlas: set `MONGODB_URI` (and optionally `MONGODB_DB`) before starting.
+- Real MongoDB / Atlas: set `MONGODB_URI` (and optionally `MONGODB_DB`, `JWT_SECRET`, `FERNET_KEY`) in `.env` locally or in Render environment variables (see `presenz/.env.example` and root `render.yaml`).
 
 ### Tests
 `python -m pytest -q tests` (covers the doc's test cases 1.1-1.6 plus permissions, reports, admin rules).

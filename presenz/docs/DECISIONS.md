@@ -2,7 +2,7 @@
 
 | # | Conflict | Decision |
 |---|---|---|
-| 1 | Mobile app (Flutter + Firebase) vs MongoDB + Render (component/deployment/test plan) | Responsive **website** (user's choice) + FastAPI + MongoDB. |
+| 1 | Mobile app (Flutter + Firebase) vs MongoDB + Render (component/deployment/test plan) | Responsive **website** (user's choice) + FastAPI + MongoDB Atlas + Render (with embedded `mongomock` fallback for local dev/tests). |
 | 2 | QR attendance in UC-02, swimlane, story #0003/#0011; absent from SRS, class, sequence, state diagrams | **Not built** (face + GPS only). |
 | 3 | UC-02 shows GPS as `<<extends>>` (optional); SRS/state chart require it | GPS is **mandatory** (SRS 4.2). |
 | 4 | Teachers add/remove classes (use-case + activity diagrams) vs admin-only (UC-05, story #0011, class diagram) | **Admin-only**; teachers see assigned classes. |
@@ -15,6 +15,8 @@
 | 11 | Notifications: channel undefined | In-app notification centre (student confirmation/absence, teacher summary, admin anomalies). |
 | 12 | LATE/PENDING statuses exist but no rule for lateness | Teacher sets session window and "late after" minutes when starting a session. |
 | 13 | Face-match threshold, GPS accuracy limit not specified | 0.55 euclidean distance (face-api default is 0.6; the admin dashboard shows real match distances so it can be tuned); GPS accuracy worse than 150 m is rejected ("Unable to determine location accurately"). Configurable via env. |
+| 14 | Local key files (`jwt.secret`, `embedding.key`) lost on ephemeral PaaS restarts | `JWT_SECRET` and `FERNET_KEY` can be set via environment variables (used on Render with MongoDB Atlas) with local file fallback for development. |
+| 15 | Demo credentials shown on login page vs production login UI | Demo quick-login buttons/password hint removed from the login screen; initial accounts are still seeded once when an empty database starts so a fresh deployment can be accessed. |
 
 ## Known limitations
 - No liveness detection: a printed photo or screen replay of the student's face could pass the face check.

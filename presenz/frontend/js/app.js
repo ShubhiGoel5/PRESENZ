@@ -150,13 +150,8 @@ function renderLogin() {
         </div>
         <button class="btn big" style="min-height:48px;font-size:1rem" id="loginBtn">Login</button>
       </form>
-      <div class="demo small muted">Demo accounts (password <b>Presenz@123</b>):<br>
-        <button class="btn sm secondary" data-demo="102316073">Student</button>
-        <button class="btn sm secondary" data-demo="T1001">Teacher</button>
-        <button class="btn sm secondary" data-demo="ADM001">Admin</button></div>
     </div></section>
   </div>`;
-  P.$$("[data-demo]").forEach((b) => b.onclick = () => { P.$("#ident").value = b.dataset.demo; P.$("#pw").value = "Presenz@123"; P.$("#pw").focus(); });
   P.$("#forgot").onclick = (e) => { e.preventDefault(); forgotModal(); };
   P.$("#loginForm").onsubmit = async (e) => {
     e.preventDefault();

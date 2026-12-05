@@ -10,4 +10,11 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.8
-      # Optional: set MONGODB_URI in the Render dashboard to use MongoDB Atlas instead of the embedded mock DB.
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: presenz
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FERNET_KEY
+        sync: false

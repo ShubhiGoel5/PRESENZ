@@ -16,9 +16,9 @@ def _load_or_create(path, factory):
 
 class SecurityManager:
     def __init__(self):
-        key = _load_or_create(config.FERNET_KEY_FILE, lambda: Fernet.generate_key().decode())
+        key = config.FERNET_KEY or _load_or_create(config.FERNET_KEY_FILE, lambda: Fernet.generate_key().decode())
         self._fernet = Fernet(key.encode())
-        self.jwt_secret = _load_or_create(config.JWT_SECRET_FILE, lambda: secrets.token_hex(32))
+        self.jwt_secret = config.JWT_SECRET or _load_or_create(config.JWT_SECRET_FILE, lambda: secrets.token_hex(32))
 
     # --- passwords
     @staticmethod
