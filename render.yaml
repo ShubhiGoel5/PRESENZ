@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: presenz
+    runtime: python
+    plan: free
+    rootDir: presenz
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      # Optional: set MONGODB_URI in the Render dashboard to use MongoDB Atlas instead of the embedded mock DB.
