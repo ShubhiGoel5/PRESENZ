@@ -113,6 +113,8 @@ tr:last-child td { border-bottom: 0; } tbody tr:hover { background: var(--surfac
 .feature i { width: 34px; height: 34px; border-radius: 10px; background: rgba(255,255,255,.18); display: grid; place-items: center; font-style: normal; }
 .login-card { display: grid; place-items: center; padding: 32px; }
 .login-card .card { width: min(420px, 100%); }
+.demo { margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--line); }
+.demo button { margin: 4px 4px 0 0; }
 
 /* ---------- attendance screen */
 .verify { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; }

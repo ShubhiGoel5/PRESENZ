@@ -16,7 +16,7 @@
 | 12 | LATE/PENDING statuses exist but no rule for lateness | Teacher sets session window and "late after" minutes when starting a session. |
 | 13 | Face-match threshold, GPS accuracy limit not specified | 0.55 euclidean distance (face-api default is 0.6; the admin dashboard shows real match distances so it can be tuned); GPS accuracy worse than 150 m is rejected ("Unable to determine location accurately"). Configurable via env. |
 | 14 | Local key files (`jwt.secret`, `embedding.key`) lost on ephemeral PaaS restarts | `JWT_SECRET` and `FERNET_KEY` can be set via environment variables (used on Render with MongoDB Atlas) with local file fallback for development. |
-| 15 | Demo credentials shown on login page vs production login UI | Demo quick-login buttons/password hint removed from the login screen; initial accounts are still seeded once when an empty database starts so a fresh deployment can be accessed. |
+| 15 | Demo password hint on login page vs production login UI | Removed the `Demo accounts (password Presenz@123):` text from the login screen while keeping the Student/Teacher/Admin quick-fill buttons; initial accounts are still seeded once when an empty database starts. |
 
 ## Known limitations
 - No liveness detection: a printed photo or screen replay of the student's face could pass the face check.
